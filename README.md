@@ -89,7 +89,7 @@ curl -X POST https://<your-project>.vercel.app/api/generate-note \
   -d '{"diagnosis":"COPD exacerbation","payer":"other","ros":{"Respiratory":"diminished breath sounds, productive cough, SpO2 91% on RA","Cardiovascular":"no edema"}}'
 ```
 
-Run the three test cases we discussed: a clearly skilled visit, a borderline one, and a
+Run three test cases: a clearly skilled visit, a borderline one, and a
 deliberately **stable/maintenance** one — confirm the last returns a
 "MEDICAL-NECESSITY CONCERN" line rather than an inflated note. Also run a non-Medicare
 case and confirm there is **no** Homebound Status section at all.
