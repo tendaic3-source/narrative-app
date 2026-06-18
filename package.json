@@ -1,0 +1,13 @@
+{
+  "name": "skilled-note-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vercel serverless backend that generates de-identified CHAP-aligned skilled nursing notes via the Claude API.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.2"
+  },
+  "devDependencies": {
+    "@vercel/node": "^5.0.0",
+    "typescript": "^5.6.0"
+  }
+}
